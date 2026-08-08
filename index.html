@@ -738,9 +738,33 @@
     const avatarEditBtn = $('avatarEditBtn');
     const avatarFileInput = $('avatarFileInput');
 
-    // ===== IN-MEMORY STATE (resets on reload) =====
-    function loadState() { /* state lives in memory for this session */ }
-    function saveState() { /* state lives in memory for this session */ }
+    // ===== PERSISTENT STORAGE (survives closing/reopening the app) =====
+    const STORAGE_KEY = 'sompay_app_state_v1';
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const data = JSON.parse(raw);
+        if (typeof data.balance === 'number') balance = data.balance;
+        if (Array.isArray(data.transactions)) transactions = data.transactions;
+        if (data.myProfile) myProfile = Object.assign(myProfile, data.myProfile);
+        if (typeof data.darkMode === 'boolean') darkMode = data.darkMode;
+      } catch (err) {
+        console.warn('Could not load saved SomPay data:', err);
+      }
+    }
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          balance: balance,
+          transactions: transactions,
+          myProfile: myProfile,
+          darkMode: darkMode
+        }));
+      } catch (err) {
+        console.warn('Could not save SomPay data:', err);
+      }
+    }
 
     // ===== HELPERS =====
     function formatCurrency(amount) {
@@ -1047,6 +1071,7 @@
       myProfile.email = email;
       myProfile.phone = phone;
       renderProfileEverywhere();
+      saveState();
       showToast('Profile updated!');
       navigateTo('profile');
     });
@@ -1070,6 +1095,7 @@
       reader.onload = function(e) {
         myProfile.photo = e.target.result;
         renderProfileEverywhere();
+        saveState();
         showToast('Profile photo updated!');
       };
       reader.onerror = function() {
@@ -1090,6 +1116,7 @@
     darkModeToggle.addEventListener('change', function() {
       darkMode = this.checked;
       applyDarkMode();
+      saveState();
       showToast(darkMode ? 'Dark mode on' : 'Dark mode off');
     });
 
@@ -1127,6 +1154,7 @@
 
     // ===== INIT =====
     loadState();
+    applyDarkMode();
     renderProfileEverywhere();
     renderHome();
     renderActivity();
