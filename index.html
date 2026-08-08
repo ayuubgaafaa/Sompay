@@ -18,7 +18,7 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      min-height: 90vh;
+      min-height: 100vh;
       margin: 0;
       padding: 10px;
     }
@@ -133,22 +133,22 @@
 
     .balance-card {
       background: linear-gradient(145deg, #0b1a33, #142b4b);
-      border-radius: 28px;
-      padding: 20px 20px;
+      border-radius: 32px;
+      padding: 30px 26px;
       color: white;
-      margin: 6px 0 14px;
-      box-shadow: 0 12px 28px rgba(10, 30, 70, 0.2);
+      margin: 8px 0 18px;
+      box-shadow: 0 14px 32px rgba(10, 30, 70, 0.22);
     }
-    .balance-label { font-size: 12px; opacity: 0.7; letter-spacing: 0.5px; font-weight: 400; }
-    .balance-amount { font-size: 32px; font-weight: 600; letter-spacing: -0.5px; margin: 4px 0 6px; }
-    .balance-actions { display: flex; gap: 12px; margin-top: 12px; }
+    .balance-label { font-size: 14px; opacity: 0.75; letter-spacing: 0.6px; font-weight: 500; }
+    .balance-amount { font-size: 42px; font-weight: 700; letter-spacing: -0.5px; margin: 8px 0 10px; }
+    .balance-actions { display: flex; gap: 14px; margin-top: 16px; }
     .btn-primary, .btn-outline-light {
       flex: 1;
-      padding: 12px 0;
+      padding: 15px 0;
       border-radius: 60px;
       border: none;
       font-weight: 600;
-      font-size: 14px;
+      font-size: 15px;
       display: flex;
       align-items: center;
       justify-content: center;
@@ -512,27 +512,29 @@
   <!-- SEND -->
   <div class="screen" id="screen-send">
     <div class="back-header"><button data-back><i class="fas fa-arrow-left"></i></button><h3>Send Money</h3></div>
-    <div class="field-group">
-      <label>Recipient email</label>
-      <input type="email" id="recipientInput" placeholder="Enter email address" autocomplete="off">
-      <div id="recipientFeedback" class="error-msg"></div>
-    </div>
-    <div id="recipientPreview" style="display:none;" class="recipient-preview"></div>
-
-    <div class="field-group">
-      <label>Amount (USD)</label>
-      <input type="text" id="amountInput" class="amount-input-big" placeholder="$ 0.00" value="">
-      <div id="amountError" class="error-msg"></div>
-      <div class="quick-amounts">
-        <button data-amount="10">$10</button>
-        <button data-amount="50">$50</button>
-        <button data-amount="100">$100</button>
-        <button data-amount="500">$500</button>
-        <button data-amount="1000">$1,000</button>
+    <div style="flex:1; display:flex; flex-direction:column; justify-content:center;">
+      <div class="field-group">
+        <label>Recipient email</label>
+        <input type="email" id="recipientInput" placeholder="Enter email address" autocomplete="off">
+        <div id="recipientFeedback" class="error-msg"></div>
       </div>
+      <div id="recipientPreview" style="display:none;" class="recipient-preview"></div>
+
+      <div class="field-group">
+        <label>Amount (USD)</label>
+        <input type="text" id="amountInput" class="amount-input-big" placeholder="$ 0.00" value="">
+        <div id="amountError" class="error-msg"></div>
+        <div class="quick-amounts">
+          <button data-amount="10">$10</button>
+          <button data-amount="50">$50</button>
+          <button data-amount="100">$100</button>
+          <button data-amount="500">$500</button>
+          <button data-amount="1000">$1,000</button>
+        </div>
+      </div>
+      <button class="btn-send-confirm" id="reviewSendBtn">Review & Send</button>
+      <div class="app-notice"><i class="fas fa-shield-alt"></i> Secured by SomPay</div>
     </div>
-    <button class="btn-send-confirm" id="reviewSendBtn">Review & Send</button>
-    <div class="app-notice"><i class="fas fa-shield-alt"></i> Secured by SomPay</div>
   </div>
 
   <!-- REVIEW -->
