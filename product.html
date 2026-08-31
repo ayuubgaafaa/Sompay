@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product — Laki Store</title>
+<meta name="description" content="Laki Store — Faahfaahin buuxa oo ku saabsan alaabta.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header">
+    <div class="container">
+        <a href="index.html" class="site-logo">Laki<span>Store</span></a>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#products">Shop</a></li>
+                <li><a href="index.html#about">About</a></li>
+                <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="header-actions">
+            <a href="index.html#products" class="header-icon">🔍</a>
+            <a href="#" class="header-icon">👤</a>
+            <a href="#" class="header-icon" id="cartIconBtn">
+                🛒
+                <span class="cart-count" id="cartCount">0</span>
+            </a>
+            <a href="index.html#products" class="btn-shop">Shop Now</a>
+            <button class="nav-toggle" id="navToggle">☰</button>
+        </div>
+    </div>
+</header>
+
+<!-- ================= PRODUCT DETAIL ================= -->
+<section class="section" style="padding-top:40px;">
+    <div class="container">
+        <a href="index.html#products" class="btn-secondary" style="color:var(--dark); border-color:var(--dark); display:inline-block; margin-bottom:30px;">◀ Dib u noqo Shop-ka</a>
+
+        <div id="productArea">
+            <p style="text-align:center; color:var(--gray); padding:60px 0;">Alaabta waa lagu raadinayaa...</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">Laki<span style="color:#00d4b8">Store</span></div>
+                <p>Alaabta caafimaadka, dhalliilka iyo qurxinta ee tayada sare — la keenay gudaha si aad naftaada ugu daryeesho si fudud oo natiijo leh.</p>
+            </div>
+            <div>
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="index.html#products">Supplements</a></li>
+                    <li><a href="index.html#products">Herbal Tea</a></li>
+                    <li><a href="index.html#products">Beauty & Care</a></li>
+                    <li><a href="index.html#products">Best Sellers</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="index.html#contact">Contact Us</a></li>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1Do1H9b1ra/" target="_blank" rel="noopener" class="social-icon facebook" aria-label="Facebook">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12.06C22 6.53 17.52 2.04 12 2.04S2 6.53 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.77-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33V22c4.78-.79 8.44-4.94 8.44-9.94Z"/></svg>
+                    </a>
+                    <a href="https://tiktok.com/@laki_online1" target="_blank" rel="noopener" class="social-icon tiktok" aria-label="TikTok">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82c-.99-.99-1.6-2.34-1.6-3.82h-3.24v14.4a3.42 3.42 0 1 1-3.42-3.42c.36 0 .7.06 1.02.16V9.9a6.6 6.6 0 0 0-1.02-.08A6.66 6.66 0 1 0 15 16.48V9.03a8.3 8.3 0 0 0 4.86 1.56V6.35a4.85 4.85 0 0 1-3.26-.53Z"/></svg>
+                    </a>
+                    <a href="https://wa.me/+254746969072" target="_blank" rel="noopener" class="social-icon whatsapp" aria-label="WhatsApp">
+                        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.79.47 3.47 1.29 4.92L2 22l5.31-1.39a9.87 9.87 0 0 0 4.73 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.15.83.84-3.07-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.55 3.7-8.24 8.26-8.24 2.2 0 4.28.86 5.84 2.42a8.21 8.21 0 0 1 2.41 5.83c0 4.55-3.7 8.23-8.24 8.23Zm4.52-6.17c-.25-.12-1.46-.72-1.68-.8-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.96-.14.16-.29.18-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.24-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.47-.01a.9.9 0 0 0-.65.3c-.22.24-.86.84-.86 2.04 0 1.2.88 2.37 1 2.53.12.16 1.73 2.64 4.2 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.55.1.47-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28Z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; <span id="year"></span> Laki Store. All rights reserved.
+        </div>
+    </div>
+</footer>
+
+<!-- ================= CHECKOUT MODAL (shared with index.html) ================= -->
+<div class="checkout-overlay" id="checkoutOverlay">
+    <div class="checkout-modal">
+        <button class="checkout-close" id="checkoutClose">&times;</button>
+        <h3>Dhammaystir Dalabkaaga</h3>
+        <p class="checkout-sub">Buuxi macluumaadkaaga, waan kula soo xiriiri doonaa si aan alaabta kuugu dhiibno.</p>
+
+        <div id="checkoutCartSummary" class="checkout-cart-summary"></div>
+
+        <form id="checkoutForm">
+            <label>Magaca Buuxa</label>
+            <input type="text" name="name" placeholder="Tusaale: Ayub Cabdi" required>
+
+            <label>Lambarka Telefoonka</label>
+            <input type="tel" name="phone" placeholder="Tusaale: 0712345678" required>
+
+            <label>Magaalada / Degmada</label>
+            <input type="text" name="location" placeholder="Tusaale: Nairobi, Eastleigh" required>
+
+            <label>Fadhiga / Cinwaanka Faahfaahsan (ikhtiyaari)</label>
+            <input type="text" name="address" placeholder="Tusaale: Building, Floor, Landmark">
+
+            <label>Fariin Dheeraad ah (ikhtiyaari)</label>
+            <textarea name="message" rows="2" placeholder="Wax faahfaahin dheeraad ah..."></textarea>
+
+            <button type="submit" class="btn-primary checkout-submit" id="checkoutSubmitBtn">Dir Dalabka ✅</button>
+            <p class="checkout-note">Kadib marka aad dirto, waxaan kula soo xiriiri doonaa taleefan si aan u xaqiijino dalabka.</p>
+        </form>
+
+        <div class="checkout-success" id="checkoutSuccess">
+            <div class="success-icon">✅</div>
+            <h4>Dalabkaaga Waa La Helay!</h4>
+            <p>Mahadsanid! Waxaan kula soo xiriiri doonaa dhawaan si aan u xaqiijino oo aan alaabta kuugu dhiibno.</p>
+            <button class="btn-secondary" id="checkoutDone" style="color:var(--dark); border-color:var(--dark);">Xir</button>
+        </div>
+    </div>
+</div>
+
+<!-- Floating WhatsApp button -->
+<a class="whatsapp-float" href="https://wa.me/+254746969072" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.79.47 3.47 1.29 4.92L2 22l5.31-1.39a9.87 9.87 0 0 0 4.73 1.21h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.15.83.84-3.07-.2-.31a8.2 8.2 0 0 1-1.26-4.36c0-4.55 3.7-8.24 8.26-8.24 2.2 0 4.28.86 5.84 2.42a8.21 8.21 0 0 1 2.41 5.83c0 4.55-3.7 8.23-8.24 8.23Zm4.52-6.17c-.25-.12-1.46-.72-1.68-.8-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.96-.14.16-.29.18-.53.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.24-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.47-.01a.9.9 0 0 0-.65.3c-.22.24-.86.84-.86 2.04 0 1.2.88 2.37 1 2.53.12.16 1.73 2.64 4.2 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.55.1.47-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.22-.16-.47-.28Z"/></svg>
+</a>
+
+<script src="assets/js/checkout-config.js"></script>
+<script src="assets/js/products-data.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+(function () {
+    var params = new URLSearchParams(window.location.search);
+    var id = params.get('id');
+    var area = document.getElementById('productArea');
+    var product = id ? getProductById(id) : null;
+
+    if (!product) {
+        area.innerHTML = '<div style="text-align:center; padding:60px 0;"><h2>Alaabtan lama helin</h2><p style="color:var(--gray); margin-top:10px;">Fadlan dib u noqo shop-ka oo dooro alaab kale.</p></div>';
+        return;
+    }
+
+    document.title = product.name + ' — Laki Store';
+
+    area.innerHTML =
+        '<div class="product-detail-grid">' +
+            '<div>' +
+                '<div class="product-gallery">' +
+                    '<div class="gallery-main" id="galleryMain">' +
+                        (product.images.length > 1 ? '<button class="gallery-arrow left" id="prevSlide" aria-label="Previous">◀</button>' : '') +
+                        '<img id="mainImage" src="' + product.images[0] + '" alt="' + product.name + '">' +
+                        (product.images.length > 1 ? '<button class="gallery-arrow right" id="nextSlide" aria-label="Next">▶</button>' : '') +
+                    '</div>' +
+                    (product.images.length > 1 ? '<div class="gallery-dots" id="galleryDots"></div>' : '') +
+                '</div>' +
+            '</div>' +
+            '<div>' +
+                '<span class="product-badge" style="position:static; display:inline-block;">In Stock</span>' +
+                '<h1 class="pd-title">' + product.name + '</h1>' +
+                '<div class="pd-price-row">KES ' + product.price.toLocaleString() + '</div>' +
+                '<p class="pd-desc">' + product.description + '</p>' +
+                '<div class="pd-actions">' +
+                    '<button id="addNow" class="btn-secondary-solid">Ku Dar Gaariga +</button>' +
+                    '<button id="buyNow" class="btn-primary">Iibso Hadda</button>' +
+                '</div>' +
+                '<div class="pd-trust">' +
+                    '<span>🚚 Free Delivery KES 3,000+</span>' +
+                    '<span>🌿 100% Natural</span>' +
+                    '<span>🔒 Secure Checkout</span>' +
+                '</div>' +
+            '</div>' +
+        '</div>';
+
+    // ---------- Gallery / slideshow logic ----------
+    var current = 0;
+    var mainImage = document.getElementById('mainImage');
+    var dotsWrap = document.getElementById('galleryDots');
+
+    function renderDots() {
+        if (!dotsWrap) return;
+        dotsWrap.innerHTML = product.images.map(function (_, i) {
+            return '<button class="dot' + (i === current ? ' active' : '') + '" data-i="' + i + '" aria-label="Go to image ' + (i + 1) + '"></button>';
+        }).join('');
+        dotsWrap.querySelectorAll('.dot').forEach(function (d) {
+            d.addEventListener('click', function () {
+                current = parseInt(this.getAttribute('data-i'));
+                update();
+            });
+        });
+    }
+
+    function update() {
+        mainImage.style.opacity = 0;
+        setTimeout(function () {
+            mainImage.src = product.images[current];
+            mainImage.style.opacity = 1;
+            renderDots();
+        }, 180);
+    }
+
+    var prevBtn = document.getElementById('prevSlide');
+    var nextBtn = document.getElementById('nextSlide');
+    if (prevBtn) prevBtn.addEventListener('click', function () {
+        current = (current - 1 + product.images.length) % product.images.length;
+        update();
+    });
+    if (nextBtn) nextBtn.addEventListener('click', function () {
+        current = (current + 1) % product.images.length;
+        update();
+    });
+    document.addEventListener('keydown', function (e) {
+        if (product.images.length <= 1) return;
+        if (e.key === 'ArrowLeft') { current = (current - 1 + product.images.length) % product.images.length; update(); }
+        else if (e.key === 'ArrowRight') { current = (current + 1) % product.images.length; update(); }
+    });
+    renderDots();
+
+    // ---------- Add to cart / Buy now ----------
+    document.getElementById('addNow').addEventListener('click', function () {
+        if (window.addToCart) window.addToCart(product.name, product.price, 1);
+    });
+
+    document.getElementById('buyNow').addEventListener('click', function () {
+        if (window.addToCart) window.addToCart(product.name, product.price, 1);
+        if (window.openCartModal) window.openCartModal();
+    });
+})();
+</script>
+</body>
+</html>
